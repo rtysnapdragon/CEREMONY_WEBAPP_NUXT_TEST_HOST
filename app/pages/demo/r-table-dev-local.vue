@@ -371,7 +371,7 @@ const columnsLocal = [
   { key: 'Actions',     slot: '#actions', label: t('action'),        sortable: true,  sort: false },
 ]
 
-usePageBreadcrumb({
+usePageBreadCrumb({
   showBack: true,
 
   backTooltip: 'Back to dashboard',
@@ -434,7 +434,7 @@ const statusColor = (s) =>
   ({ paid: 'success', failed: 'error', refunded: 'warning' })[s] ?? 'neutral'
 
   
-// usePageBreadcrumb({
+// usePageBreadCrumb({
 //   showBack: true,
 
 //   backTooltip: 'Back to dashboard',

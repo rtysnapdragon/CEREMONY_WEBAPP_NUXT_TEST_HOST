@@ -513,7 +513,7 @@ watch(showTemplatePicker, (val) => { if (val) loadTemplates() })
 watch(wid, (val) => { if (val) load(0) }, { immediate: true })
 onMounted(() => { if (!eventStore.initialized) eventStore.fetchEvents() })
 
-usePageBreadcrumb({
+usePageBreadCrumb({
   title:tr('invitations.title'),
   description:`${totalElements.value} ${tr('common.guests')} · ${sentCount.value} ${tr('invitations.sent')} · ${openedCount.value} ${tr('invitations.opened')}`,
   actions: [

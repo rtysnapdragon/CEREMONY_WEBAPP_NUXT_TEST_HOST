@@ -15,7 +15,7 @@
           Global RBreadCrumb — lives outside the scroll container so it
           always stays pinned at the top, independent of:
             1) how far the page below has scrolled
-            2) the async onMounted timing of each page's usePageBreadcrumb()
+            2) the async onMounted timing of each page's usePageBreadCrumb()
           `sticky` (not `fixed`) keeps it inside the flex flow so the
           sidebar/header layout never has to know about it.
         -->

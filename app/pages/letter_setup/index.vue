@@ -186,7 +186,7 @@ const sendAll = () => {
   showSendModal.value = true;
 };
 
-usePageBreadcrumb({
+usePageBreadCrumb({
     title:tBy({ en: 'Setup Letter Template', km: 'រៀបចំគំរូសេចក្តីអញ្ជើញ' }),
     description:activeEvent.value?.title,
     icon:"ri-heart-line",

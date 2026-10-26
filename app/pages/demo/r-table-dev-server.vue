@@ -680,7 +680,7 @@ const reloadTable = async () => {
   tableRef.value?.reload()
 }
 
-usePageBreadcrumb({
+usePageBreadCrumb({
   showBack: true,
 
   backTooltip: 'Back to dashboard',

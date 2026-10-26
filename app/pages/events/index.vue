@@ -346,7 +346,7 @@ function svgForType(code) {
 //   h('span', 'Filtered: 12',{class:"limit-badge-upgrade"}),
 //   h(resolveComponent('RBtn'), { color: 'primary', size: 'xs' }, () => 'Export'),
 // ])
-usePageBreadcrumb({
+usePageBreadCrumb({
   title:tr('setup.title'),
   description:tr('setup.subtitle'),
   // description: tr(`${eventStore.events.length} ${tr('events.events_total')}`),

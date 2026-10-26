@@ -362,7 +362,7 @@ const {
 } = useGuestPage();
 
 // ── Header via useBreadCrumb state (rendered by <RBreadCrumb> in the layout) ──
-const breadcrumb = usePageBreadcrumb({
+const breadcrumb = usePageBreadCrumb({
   title: tr("common.guests"),
   icon: "ri-user-add-line",
 });

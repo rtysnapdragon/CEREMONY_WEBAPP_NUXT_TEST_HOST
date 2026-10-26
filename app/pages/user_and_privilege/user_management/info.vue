@@ -123,7 +123,7 @@ const goBack = () => navigateTo(localePath('/user_and_privilege/user_management'
 
 onMounted(getProfileData)
 
-usePageBreadcrumb({
+usePageBreadCrumb({
   title:tr('user_management'),
   description: userData.value?.firstName || '' + ' ' + userData.value?.lastName || '',
   backTooltip: 'Back',

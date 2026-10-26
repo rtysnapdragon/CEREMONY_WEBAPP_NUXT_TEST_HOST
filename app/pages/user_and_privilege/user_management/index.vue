@@ -255,7 +255,7 @@ const tableColumns = [
   { key: "actions", label: tr("actions"), width: "80px", align: "center" },
 ];
 
-usePageBreadcrumb({
+usePageBreadCrumb({
   title: tr("user_management"),
   description: "Manage organization users",
   extra: [

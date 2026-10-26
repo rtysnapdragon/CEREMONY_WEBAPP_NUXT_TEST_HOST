@@ -50,7 +50,7 @@
 useHead({
   title:'RBreadCrumb using'
 })
-usePageBreadcrumb({
+usePageBreadCrumb({
   // ── Left side: icon + title + description ──────────────────────────
   title: 'Event Info',
   description: 'Manage ceremony events for this wedding',

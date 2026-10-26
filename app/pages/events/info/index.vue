@@ -231,7 +231,7 @@ const formRef = ref()
 const saving = ref(false)
 const isLoading = ref(false)
 
-usePageBreadcrumb({
+usePageBreadCrumb({
   title: param?.id ? 'Event Info' : 'Create Event',
   description: 'Manage ceremony events for this wedding',
   icon: 'i-lucide-calendar',
