@@ -180,7 +180,7 @@ definePageMeta({layout:'navbar'})
 <style lang="scss">
 .help-search-card {
   display: flex; align-items: center; gap: 12px;
-  background: var(--c-surface); border: 1.5px solid var(--color-border);
+  background: var(--bg-surface); border: 1.5px solid var(--color-border);
   border-radius: 14px; padding: 14px 18px; margin-bottom: 24px;
   transition: border-color 0.15s, background 0.25s;
 
@@ -214,7 +214,7 @@ definePageMeta({layout:'navbar'})
 
 .help-card {
   display: flex; align-items: center; gap: 12px; padding: 14px 16px;
-  background: var(--c-surface); border: 1px solid var(--color-border);
+  background: var(--bg-surface); border: 1px solid var(--color-border);
   border-radius: 14px; text-decoration: none; transition: all 0.15s;
 
   &:hover { background: var(--color-item-hover); transform: translateX(2px); }
@@ -234,7 +234,7 @@ definePageMeta({layout:'navbar'})
 .faq-list { display: flex; flex-direction: column; gap: 4px; }
 
 .faq-item {
-  background: var(--c-surface); border: 1px solid var(--color-border);
+  background: var(--bg-surface); border: 1px solid var(--color-border);
   border-radius: 14px; overflow: hidden; transition: background 0.25s;
 
   &--open { border-color: var(--color-accent); }
@@ -261,7 +261,7 @@ definePageMeta({layout:'navbar'})
 
 // Sys info
 .sys-info {
-  background: var(--c-surface); border: 1px solid var(--color-border);
+  background: var(--bg-surface); border: 1px solid var(--color-border);
   border-radius: 14px; overflow: hidden; transition: background 0.25s;
 
   &__row {
@@ -279,7 +279,7 @@ definePageMeta({layout:'navbar'})
   @media (max-width: 900px) { position: static; } }
 
 .help-sidebar-card {
-  background: var(--c-surface); border: 1px solid var(--color-border);
+  background: var(--bg-surface); border: 1px solid var(--color-border);
   border-radius: 16px; padding: 18px; transition: background 0.25s;
 
   &--accent { border-color: var(--color-accent); background: var(--color-item-active-bg); }

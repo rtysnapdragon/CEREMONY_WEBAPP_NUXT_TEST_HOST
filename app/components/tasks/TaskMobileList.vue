@@ -11,7 +11,7 @@
 
     <div
       v-if="!tasks.length"
-      class="flex flex-col items-center justify-center gap-[var(--sp-3)] rounded-[var(--r-xl)] border border-dashed border-[var(--c-border)] bg-[var(--c-surface)] p-[var(--sp-10)] text-center"
+      class="flex flex-col items-center justify-center gap-[var(--sp-3)] rounded-[var(--r-xl)] border border-dashed border-[var(--c-border)] bg-[var(--bg-surface)] p-[var(--sp-10)] text-center"
     >
       <div
         class="flex h-12 w-12 items-center justify-center rounded-[var(--r-lg)] bg-[var(--c-hover)] text-[var(--c-muted)]"

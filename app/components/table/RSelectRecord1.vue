@@ -158,10 +158,10 @@ const uiSelection = {
 .rty-modal {
   .rty-popup-drop-record {
     .trigger {
-      background: var(--c-surface);
+      background: var(--bg-surface);
     }
     .popup {
-      background: var(--c-surface);
+      background: var(--bg-surface);
     }
   }
 }

@@ -52,7 +52,7 @@ const { t } = useI18n()
     padding: 0.5rem 1rem;
     border-radius: 8px;
 
-    background: var(--c-surface);
+    background: var(--bg-surface);
     color: var(--c-text);
     border: 1px solid var(--c-border);
 

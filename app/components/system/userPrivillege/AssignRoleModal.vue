@@ -227,7 +227,7 @@ watch(() => props.modelValue, (val) => {
   gap: var(--sp-3);
   margin: var(--sp-3) 0;
   padding: var(--sp-3) var(--sp-4);
-  background: var(--c-surface-1);
+  background: var(--bg-surface-1);
   border: 1px solid var(--c-border);
   border-radius: var(--r-xl);
   flex-wrap: wrap;
@@ -329,7 +329,7 @@ watch(() => props.modelValue, (val) => {
 }
 .arm-perm-more {
   font-size: 0.5625rem; padding: 2px 6px; border-radius: 999px;
-  background: var(--c-surface-2); color: var(--c-muted); font-weight: 600;
+  background: var(--bg-surface-2); color: var(--c-muted); font-weight: 600;
 }
 
 .arm-role-right { display: flex; align-items: center; flex-shrink: 0; }

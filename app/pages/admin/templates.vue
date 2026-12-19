@@ -523,7 +523,7 @@ const formatDate = (dt) => {
   display: flex; align-items: center; justify-content: space-between;
   padding: var(--sp-3) var(--sp-4); border-radius: var(--r-lg);
   border: 1px solid var(--c-border); cursor: pointer;
-  background: var(--c-surface); transition: all .15s;
+  background: var(--bg-surface); transition: all .15s;
   &:hover  { border-color: var(--c-accent); background: rgba(255,140,66,0.04); }
   &.assigned { border-color: var(--c-accent); background: rgba(255,140,66,0.07); }
 }
@@ -569,7 +569,7 @@ const formatDate = (dt) => {
   background: rgba(0,0,0,.55); display: flex; align-items: center; justify-content: center;
 }
 .modal-box {
-  background: var(--c-surface); border: 1px solid var(--c-border);
+  background: var(--bg-surface); border: 1px solid var(--c-border);
   border-radius: var(--r-xl); padding: var(--sp-6); max-width: 400px; width: 90%;
   display: flex; flex-direction: column; align-items: center; gap: var(--sp-3);
 }

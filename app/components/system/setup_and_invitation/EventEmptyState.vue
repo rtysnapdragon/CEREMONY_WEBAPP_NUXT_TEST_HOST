@@ -276,7 +276,7 @@ defineEmits(['create', 'open'])
   align-items: center;
   justify-content: center;
 
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--glass-border);
 
   box-shadow: var(--glass-shadow);

@@ -13,7 +13,7 @@
     <article
       v-for="task in tasks"
       :key="task.id"
-      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--c-surface)] p-[var(--sp-4)] shadow-sm"
+      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--bg-surface)] p-[var(--sp-4)] shadow-sm"
       :class="isOverdue(task) ? 'border-[var(--c-danger)]' : ''"
     >
       <div

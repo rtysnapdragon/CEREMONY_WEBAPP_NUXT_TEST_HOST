@@ -12,7 +12,7 @@
 
   .ef-banner-bg {
     position: absolute; inset: 0;
-    background: var(--banner-bg, linear-gradient(135deg, var(--c-surface), var(--c-bg)));
+    background: var(--banner-bg, linear-gradient(135deg, var(--bg-surface), var(--c-bg)));
     z-index: 0;
 
     &::after {

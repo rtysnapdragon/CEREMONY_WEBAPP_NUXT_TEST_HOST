@@ -111,7 +111,7 @@ const fnDeleteImage = async () => {
 
 .modal-logout-container {
   position: relative;
-  background-color: var(--c-surface);
+  background-color: var(--bg-surface);
   display: flex;
   flex-direction: column;
   width: 216px;
@@ -186,7 +186,7 @@ const fnDeleteImage = async () => {
 
   .change-picture-container {
     border: 4px solid var(--bg-content);
-    background: var(--c-surface);
+    background: var(--bg-surface);
     color: var(--color-w-b-1);
     border-radius: 100%;
     width: 35px;

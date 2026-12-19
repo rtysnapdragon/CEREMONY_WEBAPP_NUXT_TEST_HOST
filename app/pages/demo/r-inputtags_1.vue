@@ -372,7 +372,7 @@ definePageMeta({layout: 'navbar'})
   padding:        var(--sp-4);
   border-radius:  var(--r-lg);
   border:         1px solid var(--c-border);
-  background:     color-mix(in srgb, var(--c-surface) 55%, transparent);
+  background:     color-mix(in srgb, var(--bg-surface) 55%, transparent);
 
   h3 {
     font-size:   0.875rem;

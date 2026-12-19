@@ -491,7 +491,7 @@ usePageBreadCrumb({
   padding:     var(--sp-3) var(--sp-4);
   border-radius: var(--r-lg);
   border:      1px solid var(--c-border);
-  background:  color-mix(in srgb, var(--c-surface) 55%, transparent);
+  background:  color-mix(in srgb, var(--bg-surface) 55%, transparent);
   transition:  border-color var(--t-fast) var(--ease-out),
                box-shadow   var(--t-fast) var(--ease-out);
 
@@ -844,7 +844,7 @@ usePageBreadCrumb({
 .ec--add {
   min-height:      260px;
   border:          2px dashed var(--c-border);
-  background:      color-mix(in srgb, var(--c-surface) 30%, transparent);
+  background:      color-mix(in srgb, var(--bg-surface) 30%, transparent);
   display:         flex;
   align-items:     center;
   justify-content: center;
@@ -907,7 +907,7 @@ usePageBreadCrumb({
     height:  52px;
     border-radius: 50%;
     border:  2px solid var(--c-border);
-    background: color-mix(in srgb, var(--c-surface) 50%, transparent);
+    background: color-mix(in srgb, var(--bg-surface) 50%, transparent);
     color:   var(--c-muted);
     font-size: 1.5rem;
     margin-bottom: var(--sp-1);
@@ -1018,7 +1018,7 @@ usePageBreadCrumb({
     }
 
     &__dot-btn {
-      background: color-mix(in srgb, var(--c-surface) 80%, transparent);
+      background: color-mix(in srgb, var(--bg-surface) 80%, transparent);
     }
 
     &__menu {
@@ -1029,11 +1029,11 @@ usePageBreadCrumb({
   }
 
   .ec--add {
-    background: color-mix(in srgb, var(--c-surface) 15%, transparent);
+    background: color-mix(in srgb, var(--bg-surface) 15%, transparent);
   }
 
   .sp-stat {
-    background: color-mix(in srgb, var(--c-surface) 40%, transparent);
+    background: color-mix(in srgb, var(--bg-surface) 40%, transparent);
   }
 }
 </style>

@@ -1001,7 +1001,7 @@ onBeforeUnmount(() => {
   // border: 1px solid var(--c-border);
   border-radius: var(--r-md);
 
-  background: var(--c-surface);
+  background: var(--bg-surface);
   box-sizing: border-box;
 }
 
@@ -1199,7 +1199,7 @@ onBeforeUnmount(() => {
   border: 1px solid var(--c-border);
   border-radius: 10px;
 
-  background: var(--c-surface);
+  background: var(--bg-surface);
 
   box-shadow: 0 14px 35px rgba(0, 0, 0, 0.35);
 }

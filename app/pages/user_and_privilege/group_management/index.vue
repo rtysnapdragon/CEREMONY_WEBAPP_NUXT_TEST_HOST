@@ -286,7 +286,7 @@ onMounted(fetchRoles)
 }
 .rm-perm-group-header {
   display: flex; align-items: center; gap: var(--sp-3);
-  padding: var(--sp-3) var(--sp-4); background: var(--c-surface-1);
+  padding: var(--sp-3) var(--sp-4); background: var(--bg-surface-1);
 }
 .rm-perm-group-icon {
   width: 28px; height: 28px; border-radius: var(--r-lg); flex-shrink: 0;
@@ -312,7 +312,7 @@ onMounted(fetchRoles)
   font-size: 0.625rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
   i { font-size: 0.65rem; }
   &.has     { background: rgba(34,197,94,0.1); color: #16a34a; }
-  &.missing { background: var(--c-surface-2); color: var(--c-muted); opacity: 0.6; }
+  &.missing { background: var(--bg-surface-2); color: var(--c-muted); opacity: 0.6; }
 }
 
 .rm-perm-toggle {

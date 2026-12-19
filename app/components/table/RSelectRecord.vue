@@ -155,13 +155,13 @@ const mergedUI = computed(() => ({
     height:        32px;
     border-radius: 10px;
     padding:       0 8px 0 10px;
-    background:    var(--bg-content, var(--c-surface));
+    background:    var(--bg-content, var(--bg-surface));
     color:         var(--color-w-b-1);
     cursor:        pointer;
     transition:    background var(--t-fast) var(--ease-out),
                    border-color var(--t-fast) var(--ease-out);
 
-    &:hover { background: color-mix(in srgb, var(--c-accent) 6%, var(--c-surface)); }
+    &:hover { background: color-mix(in srgb, var(--c-accent) 6%, var(--bg-surface)); }
 
     // Bug fix: .disabled was inside trigger span — now on the trigger div itself
     &.disabled {
@@ -194,7 +194,7 @@ const mergedUI = computed(() => ({
     min-width:      60px;
     position:       absolute;
     padding:        6px 0;
-    background:     var(--bg-content, var(--c-surface));
+    background:     var(--bg-content, var(--bg-surface));
     border-radius:  10px;
     box-shadow:     0 6px 20px color-mix(in srgb, #000 18%, transparent);
     bottom:         4px;
@@ -233,8 +233,8 @@ const mergedUI = computed(() => ({
 .rty-content,
 .rty-modal {
   .rty-popup-drop-record {
-    .trigger { background: var(--c-surface); }
-    .popup   { background: var(--c-surface); }
+    .trigger { background: var(--bg-surface); }
+    .popup   { background: var(--bg-surface); }
   }
 }
 
@@ -253,16 +253,16 @@ const mergedUI = computed(() => ({
   font-size:       13px !important;
   font-family:     var(--font-400) !important;
   color:           var(--color-w-b-1) !important;
-  // background:      var(--bg-content, var(--c-surface)) !important;
+  // background:      var(--bg-content, var(--bg-surface)) !important;
   border:          none !important;
   // box-shadow:      none !important;
   cursor:          pointer !important;
-  background:    var(--bg-content, var(--c-surface)) !important;
+  background:    var(--bg-content, var(--bg-surface)) !important;
   box-shadow:    0px 1px 20px color-mix(in srgb, #393939 4%, transparent) !important;
   transition:      background var(--t-fast) var(--ease-out) !important;
 
   &:hover:not([data-disabled]) {
-    background: color-mix(in srgb, var(--c-accent) 6%, var(--c-surface)) !important;
+    background: color-mix(in srgb, var(--c-accent) 6%, var(--bg-surface)) !important;
   }
   &[data-disabled] { opacity: .5; cursor: not-allowed !important; }
 }
@@ -294,7 +294,7 @@ const mergedUI = computed(() => ({
   padding:       6px 0 !important;
   border-radius: 10px !important;
   border:        none !important;
-  background:    var(--bg-content, var(--c-surface)) !important;
+  background:    var(--bg-content, var(--bg-surface)) !important;
   box-shadow:    0 6px 20px color-mix(in srgb, #000 18%, transparent) !important;
   animation:     rsr-ani-up 0.2s ease-in-out !important;
 }
@@ -347,7 +347,7 @@ const mergedUI = computed(() => ({
   .rty-popup-drop-record .popup,
   .rsr-u-base,
   .rsr-u-content {
-    background: var(--c-surface) !important;
+    background: var(--bg-surface) !important;
   }
 }
 </style>

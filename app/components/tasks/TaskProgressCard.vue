@@ -4,7 +4,7 @@
   >
     <!-- Overall Progress -->
     <div
-      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--c-surface)] p-[var(--sp-5)] shadow-sm transition-shadow hover:shadow-md"
+      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--bg-surface)] p-[var(--sp-5)] shadow-sm transition-shadow hover:shadow-md"
     >
       <div class="flex items-start justify-between gap-[var(--sp-4)]">
         <div>
@@ -48,7 +48,7 @@
 
     <!-- Completed -->
     <div
-      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--c-surface)] p-[var(--sp-5)] shadow-sm transition-shadow hover:shadow-md"
+      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--bg-surface)] p-[var(--sp-5)] shadow-sm transition-shadow hover:shadow-md"
     >
       <div class="flex items-start justify-between gap-[var(--sp-4)]">
         <div>
@@ -81,7 +81,7 @@
 
     <!-- In Progress -->
     <div
-      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--c-surface)] p-[var(--sp-5)] shadow-sm transition-shadow hover:shadow-md"
+      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--bg-surface)] p-[var(--sp-5)] shadow-sm transition-shadow hover:shadow-md"
     >
       <div class="flex items-start justify-between gap-[var(--sp-4)]">
         <div>
@@ -114,7 +114,7 @@
 
     <!-- Pending -->
     <div
-      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--c-surface)] p-[var(--sp-5)] shadow-sm transition-shadow hover:shadow-md"
+      class="rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--bg-surface)] p-[var(--sp-5)] shadow-sm transition-shadow hover:shadow-md"
     >
       <div class="flex items-start justify-between gap-[var(--sp-4)]">
         <div>

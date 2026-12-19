@@ -738,7 +738,7 @@ const handleTelegram = () => triggerTelegram({ onSuccess: () => socialSuccess('T
   height: 40px;
   border: 0.5px solid var(--c-border);
   border-radius: var(--r-full);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   color: var(--c-text);
   font-size: 0.78rem;
   font-weight: 500;

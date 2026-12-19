@@ -660,7 +660,7 @@ definePageMeta({ layout: 'navbar', middleware: ['auth'] })
 }
 
 .sidebar-card, .section-card {
-  background: var(--c-surface, #fff);
+  background: var(--bg-surface, #fff);
   border-radius: 12px;
   border: 1px solid var(--c-border);
   padding: 1.5rem;
@@ -698,7 +698,7 @@ definePageMeta({ layout: 'navbar', middleware: ['auth'] })
   padding: 0; margin: 0; box-sizing: border-box;
   border-radius: 50%;
   background: var(--c-primary, #6366f1); color: #fff;
-  border: 2px solid var(--c-surface, #fff);
+  border: 2px solid var(--bg-surface, #fff);
   display: flex; align-items: center; justify-content: center;
   font-size: 0.7rem; line-height: 1; cursor: pointer; z-index: 3;
   &:hover:not(:disabled) { opacity: 0.85; }
@@ -711,7 +711,7 @@ definePageMeta({ layout: 'navbar', middleware: ['auth'] })
   padding: 0; margin: 0; box-sizing: border-box;
   border-radius: 50%;
   background: var(--c-danger, #ef4444); color: #fff;
-  border: 2px solid var(--c-surface, #fff);
+  border: 2px solid var(--bg-surface, #fff);
   display: flex; align-items: center; justify-content: center;
   font-size: 0.65rem; line-height: 1; cursor: pointer; z-index: 3;
   opacity: 0; transition: opacity 0.15s;
@@ -776,7 +776,7 @@ definePageMeta({ layout: 'navbar', middleware: ['auth'] })
 .btn-change {
   display: inline-flex; align-items: center; gap: 4px;
   padding: 0 12px; height: 38px; border-radius: 8px; border: 1px solid var(--c-border);
-  background: var(--c-surface); color: var(--c-text); font-size: 0.8rem; font-weight: 500;
+  background: var(--bg-surface); color: var(--c-text); font-size: 0.8rem; font-weight: 500;
   cursor: pointer; white-space: nowrap; transition: border-color 0.15s, background 0.15s;
   &:hover { border-color: var(--c-accent); background: var(--c-accent-soft); }
 }
@@ -787,14 +787,14 @@ definePageMeta({ layout: 'navbar', middleware: ['auth'] })
   display: flex; align-items: center; justify-content: center; padding: 1rem;
 }
 .modal-box {
-  background: var(--c-surface); border: 1px solid var(--c-border);
+  background: var(--bg-surface); border: 1px solid var(--c-border);
   border-radius: 12px; width: 100%; max-width: 420px;
   box-shadow: 0 20px 60px rgba(0,0,0,.3); overflow: hidden;
 }
 .modal-header {
   display: flex; align-items: center; justify-content: space-between;
   padding: 1rem 1.25rem; border-bottom: 1px solid var(--c-border);
-  background: var(--c-surface);
+  background: var(--bg-surface);
 }
 .modal-title { font-size: 1rem; font-weight: 600; color: var(--c-text); display: flex; align-items: center; gap: 6px; }
 .modal-close {
@@ -804,12 +804,12 @@ definePageMeta({ layout: 'navbar', middleware: ['auth'] })
   transition: color 0.15s, background 0.15s;
   &:hover { background: rgba(248,113,113,.15); color: var(--c-danger); border-color: var(--c-danger); }
 }
-.modal-body { padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; background: var(--c-surface); }
+.modal-body { padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; background: var(--bg-surface); }
 .modal-desc { font-size: 0.85rem; color: var(--c-muted); margin: 0; line-height: 1.5; }
 .modal-footer {
   padding: 1rem 1.25rem; border-top: 1px solid var(--c-border);
   display: flex; justify-content: flex-end; gap: 8px;
-  background: var(--c-surface);
+  background: var(--bg-surface);
 }
 .btn-outline-sm {
   padding: 0.4rem 1rem; border-radius: 8px; border: 1px solid var(--c-border);

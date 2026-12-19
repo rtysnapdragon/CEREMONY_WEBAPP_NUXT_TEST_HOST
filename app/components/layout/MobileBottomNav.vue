@@ -106,7 +106,7 @@ watch(() => route.path, () => closeSheet())
   left: 0;
   right: 0;
   z-index: 100;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-top: 1px solid var(--color-border);
   padding: 6px 8px;
   padding-bottom: calc(6px + env(safe-area-inset-bottom));
@@ -178,7 +178,7 @@ watch(() => route.path, () => closeSheet())
   left: 0;
   right: 0;
   z-index: 201;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-radius: 20px 20px 0 0;
   padding: 12px 16px 32px;
   padding-bottom: calc(32px + env(safe-area-inset-bottom));

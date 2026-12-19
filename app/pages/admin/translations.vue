@@ -944,7 +944,7 @@ onUnmounted(() => {
   font-size: 0.72rem;
   color: var(--c-muted);
   code {
-    background: var(--c-surface);
+    background: var(--bg-surface);
     padding: 2px 6px;
     border-radius: 4px;
   }
@@ -994,7 +994,7 @@ onUnmounted(() => {
   padding: var(--sp-3);
   border-radius: var(--r-md);
   border: 1px solid var(--c-border);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
 
@@ -1076,7 +1076,7 @@ onUnmounted(() => {
     border-bottom: 1px solid var(--c-border);
     position: sticky;
     top: 0;
-    background: var(--c-surface);
+    background: var(--bg-surface);
     z-index: 1;
   }
   td {

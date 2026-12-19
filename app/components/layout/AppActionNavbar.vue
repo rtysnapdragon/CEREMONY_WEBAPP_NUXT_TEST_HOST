@@ -377,7 +377,7 @@ const handleLogout = async () => {
 /* Global — teleported dropdown lives in <body>, outside scoped styles */
 .tb-profile-dropdown {
   min-width: 220px;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: 12px;
   padding: 6px;

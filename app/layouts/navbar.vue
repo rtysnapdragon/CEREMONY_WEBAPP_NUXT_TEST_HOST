@@ -66,7 +66,7 @@
     z-index: 100;
     flex-shrink: 0;
     padding: var(--sp-1) 0;
-    background: var(--c-surface);
+    background: var(--bg-surface);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
   }

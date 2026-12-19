@@ -154,7 +154,7 @@
   
   <style lang="scss" scoped>
   .dialog {
-    background: var(--c-surface);
+    background: var(--bg-surface);
     padding: 10px;
     border-radius: 10px;
   }
@@ -180,7 +180,7 @@
     .change-picture-container {
     border: 2px solid rgba(0, 0, 0,0.05); 
     // border: 4px solid var(--bg-content);
-    background: var(--c-surface);
+    background: var(--bg-surface);
     color: var(--color-w-b-1);
     border-radius: 100%;
     width: 30px;

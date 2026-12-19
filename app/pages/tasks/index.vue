@@ -9,7 +9,7 @@
     />
 
     <div
-      class="flex min-h-0 flex-1 flex-col rounded-[var(--r-md)] bg-[var(--c-surface)] p-4"
+      class="flex min-h-0 flex-1 flex-col rounded-[var(--r-md)] bg-[var(--bg-surface)] p-4"
     >
       <div class="shrink-0">
         <TaskFilters

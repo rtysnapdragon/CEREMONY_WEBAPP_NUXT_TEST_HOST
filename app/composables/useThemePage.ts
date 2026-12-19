@@ -5,7 +5,7 @@ import type { ThemeItem, ThemePreset, ThemeTokenItem } from '~/stores/theme'
 
 export const DEFAULT_TOKENS: ThemeTokenItem[] = [
   { id: '', token: '--c-bg',       lightValue: '#f8f5f0',               darkValue: '#0a0a0b',               category: 'core',      description: 'Page background',          sortOrder: 1 },
-  { id: '', token: '--c-surface',  lightValue: '#ffffff',               darkValue: '#1a1a1e',               category: 'core',      description: 'Surface / card background', sortOrder: 2 },
+  { id: '', token: '--bg-surface',  lightValue: '#ffffff',               darkValue: '#1a1a1e',               category: 'core',      description: 'Surface / card background', sortOrder: 2 },
   { id: '', token: '--c-accent',   lightValue: '#ff8c42',               darkValue: '#ff8c42',               category: 'core',      description: 'Primary accent color',      sortOrder: 3 },
   { id: '', token: '--c-accent-2', lightValue: '#ffb347',               darkValue: '#ffb347',               category: 'core',      description: 'Secondary accent',          sortOrder: 4 },
   { id: '', token: '--c-border',   lightValue: 'rgba(255,140,66,0.16)', darkValue: 'rgba(255,140,66,0.20)', category: 'core',      description: 'Border color',              sortOrder: 5 },
@@ -121,7 +121,7 @@ export const SHADOW_FIELDS = [
 ]
 
 export const PREVIEW_TOKENS = [
-  { var: '--c-bg' }, { var: '--c-surface' }, { var: '--c-accent' }, { var: '--c-border' },
+  { var: '--c-bg' }, { var: '--bg-surface' }, { var: '--c-accent' }, { var: '--c-border' },
   { var: '--c-text' }, { var: '--c-muted' }, { var: '--c-success' }, { var: '--c-danger' },
 ]
 

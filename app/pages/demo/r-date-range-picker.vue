@@ -456,7 +456,7 @@ definePageMeta({
     font-family:   var(--font-fallback);
     font-size:     0.875rem;
     color:         var(--c-text);
-    background:    var(--c-surface);
+    background:    var(--bg-surface);
     border:        1px solid var(--c-border);
     border-radius: var(--radius-md);
     outline:       none;

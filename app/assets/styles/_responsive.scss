@@ -145,7 +145,7 @@
   bottom: 0;
   left: 0;
   right: 0;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   height: var(--bottom-nav-height);
   backdrop-filter: var(--glass-blur);
   border-top: 1px solid var(--c-border);
@@ -224,7 +224,7 @@
     bottom: 0;
     left: 0;
     right: 0;
-    background: var(--c-surface);
+    background: var(--bg-surface);
     border-radius: var(--r-2xl) var(--r-2xl) 0 0;
     padding: var(--sp-6);
     transform: translateY(100%);

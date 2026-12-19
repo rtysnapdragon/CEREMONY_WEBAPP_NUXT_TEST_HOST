@@ -173,7 +173,7 @@ const toggleColorMode = () => {
   bottom: 0;
   width: min(300px, 88vw);
   z-index: 301;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -371,7 +371,7 @@ const toggleColorMode = () => {
     padding: 10px 10px;
     padding-bottom: calc(10px + env(safe-area-inset-bottom));
     flex-shrink: 0;
-    background: var(--c-surface);
+    background: var(--bg-surface);
   }
 
   &__footer-nav {

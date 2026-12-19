@@ -1,6 +1,6 @@
 <template>
   <article
-    class="group flex items-start gap-[var(--sp-3)] rounded-[var(--r-lg)] border border-[var(--c-border)] bg-[var(--c-surface)] p-[var(--sp-4)] shadow-sm"
+    class="group flex items-start gap-[var(--sp-3)] rounded-[var(--r-lg)] border border-[var(--c-border)] bg-[var(--bg-surface)] p-[var(--sp-4)] shadow-sm"
     :class="{
       'opacity-60': task.status === 'completed',
 

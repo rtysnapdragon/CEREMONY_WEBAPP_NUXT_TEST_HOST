@@ -64,7 +64,7 @@ const allowed = computed(() => {
   align-items: center;
   gap: var(--sp-2);
   padding: var(--sp-5) var(--sp-6);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-xl);
   text-align: center;

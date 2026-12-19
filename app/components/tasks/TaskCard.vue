@@ -1,7 +1,7 @@
 <template>
   <article
     draggable="true"
-    class="group min-h-[209px] relative cursor-grab rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--c-surface)] p-[var(--sp-4)] shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:cursor-grabbing active:scale-[0.98]"
+    class="group min-h-[209px] relative cursor-grab rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--bg-surface)] p-[var(--sp-4)] shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md active:cursor-grabbing active:scale-[0.98]"
     :class="[
       isOverdue(task) ? 'border-[var(--c-danger)]' : '',
       draggedTaskId === task.id ? 'scale-[0.98] rotate-1 opacity-40' : '',

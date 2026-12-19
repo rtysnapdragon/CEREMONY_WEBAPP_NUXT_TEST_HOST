@@ -493,7 +493,7 @@ function submitForm() {
     flex-direction: column;
     gap:            var(--space-3);
     padding:        var(--space-4);
-    background:     var(--c-surface);
+    background:     var(--bg-surface);
     border:         1px solid var(--c-border);
     border-radius:  var(--radius-lg);
 
@@ -556,7 +556,7 @@ function submitForm() {
     display:        flex;
     flex-direction: column;
     height:         100%;
-    background:     var(--c-surface);
+    background:     var(--bg-surface);
   }
 
   &__custom-header {
@@ -612,7 +612,7 @@ function submitForm() {
     font-family:   var(--font-fallback);
     font-size:     0.875rem;
     color:         var(--c-text);
-    background:    var(--c-surface);
+    background:    var(--bg-surface);
     border:        1px solid var(--c-border);
     border-radius: var(--radius-md);
     outline:       none;

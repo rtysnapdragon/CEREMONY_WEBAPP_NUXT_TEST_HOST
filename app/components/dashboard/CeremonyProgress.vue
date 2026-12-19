@@ -269,7 +269,7 @@ $accent-gold: #d4a843;
   height: 20px;
   border-radius: 50%;
   border: 2px solid var(--c-border);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   display: flex;
   align-items: center;
   justify-content: center;

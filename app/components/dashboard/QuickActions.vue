@@ -98,7 +98,7 @@ const quickActions = [
   &:hover {
     transform: translateY(-2px);
     border-color: var(--c-border);
-    background: var(--c-surface);
+    background: var(--bg-surface);
   }
 
   &.action-orange {

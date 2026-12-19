@@ -84,7 +84,7 @@ const print = () => {
 .ppm-modal {
   width: min(1400px, 100%);
   height: min(95vh, 100%);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-radius: 24px;
   overflow: hidden;
 

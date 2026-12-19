@@ -140,7 +140,7 @@ const initialsStyle = computed(() => ({
   min-width: 6px;
   min-height: 6px;
   border-radius: 50%;
-  border: 2px solid var(--c-surface, #fff);
+  border: 2px solid var(--bg-surface, #fff);
 }
 .av-online  { background: #22c55e; }
 .av-offline { background: #94a3b8; }

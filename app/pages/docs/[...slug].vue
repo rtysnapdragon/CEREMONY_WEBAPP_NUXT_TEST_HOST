@@ -158,7 +158,7 @@ definePageMeta({ layout: 'docs'})
     :deep(code) {
       padding: 0.15rem 0.35rem;
       border-radius: var(--r-sm);
-      background: var(--c-surface);
+      background: var(--bg-surface);
       border: 1px solid var(--c-border);
       font-size: var(--code-font-size);
       font-family: var(--code-font-family);
@@ -177,7 +177,7 @@ definePageMeta({ layout: 'docs'})
       margin-bottom: var(--sp-6);
 
       th {
-        background: var(--c-surface);
+        background: var(--bg-surface);
         color: var(--c-muted);
         font-weight: 600;
         padding: var(--sp-3) var(--sp-4);

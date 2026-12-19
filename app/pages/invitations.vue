@@ -629,7 +629,7 @@ onMounted(() => { if (!eventStore.initialized) eventStore.fetchEvents() })
     color: var(--c-muted);
     white-space: nowrap;
     padding: 4px var(--sp-3);
-    background: var(--c-surface-alt);
+    background: var(--bg-surface-alt);
     border-radius: var(--r-full);
     border: 1px solid var(--c-border);
   }
@@ -714,7 +714,7 @@ onMounted(() => { if (!eventStore.initialized) eventStore.fetchEvents() })
       &.rsvp-declined   { background: color-mix(in srgb, var(--c-danger) 15%, transparent);  color: var(--c-danger); }
       &.rsvp-attended   { background: color-mix(in srgb, var(--c-success) 10%, transparent); color: var(--c-success); }
       &.rsvp-no_show    { background: color-mix(in srgb, var(--c-warning) 15%, transparent); color: var(--c-warning); }
-      &.rsvp-unknown    { background: var(--c-surface-alt); color: var(--c-muted); }
+      &.rsvp-unknown    { background: var(--bg-surface-alt); color: var(--c-muted); }
     }
 
     // Invitation / opened status
@@ -772,7 +772,7 @@ onMounted(() => { if (!eventStore.initialized) eventStore.fetchEvents() })
       &:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
 
       &--view  { background: color-mix(in srgb, var(--c-accent) 12%, transparent);  color: var(--c-accent);  border-color: color-mix(in srgb, var(--c-accent) 25%, transparent); }
-      &--copy  { background: var(--c-surface-alt); color: var(--c-muted); border-color: var(--c-border); }
+      &--copy  { background: var(--bg-surface-alt); color: var(--c-muted); border-color: var(--c-border); }
       &--tg    { background: #229ed918; color: #229ed9; border-color: #229ed930; }
       &--email { background: #ea433518; color: #ea4335; border-color: #ea433530; }
       &--wa    { background: #25d36618; color: #25d366; border-color: #25d36630; }
@@ -800,14 +800,14 @@ onMounted(() => { if (!eventStore.initialized) eventStore.fetchEvents() })
     padding: var(--sp-3);
     border: 1px solid var(--c-border);
     border-radius: var(--r-lg);
-    background: var(--c-surface);
+    background: var(--bg-surface);
     transition: border-color 0.15s;
 
     &:hover { border-color: color-mix(in srgb, var(--c-accent) 40%, transparent); }
 
     &--active {
       border-color: var(--c-accent);
-      background: color-mix(in srgb, var(--c-accent) 5%, var(--c-surface));
+      background: color-mix(in srgb, var(--c-accent) 5%, var(--bg-surface));
     }
   }
 
@@ -815,7 +815,7 @@ onMounted(() => { if (!eventStore.initialized) eventStore.fetchEvents() })
     width: 100%;
     height: 80px;
     border-radius: var(--r-sm);
-    background: var(--c-surface-alt);
+    background: var(--bg-surface-alt);
     display: flex;
     align-items: center;
     justify-content: center;

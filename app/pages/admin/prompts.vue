@@ -616,7 +616,7 @@ onMounted(async () => {
   &:hover { border-color: var(--c-accent); }
   &.pm-card--inactive { opacity: .6; }
 }
-.pm-card-skel { height: 220px; background: var(--c-surface); border-radius: var(--r-md); }
+.pm-card-skel { height: 220px; background: var(--bg-surface); border-radius: var(--r-md); }
 
 .pm-card-head {
   display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3);
@@ -678,7 +678,7 @@ onMounted(async () => {
 .pm-vars-label { font-size: .72rem; color: var(--c-muted); font-weight: 500; }
 .pm-var-chip {
   display: inline-block; padding: 2px 8px;
-  background: var(--c-surface); border: 1px solid var(--c-border);
+  background: var(--bg-surface); border: 1px solid var(--c-border);
   border-radius: 4px; font-size: .72rem; font-family: monospace; color: var(--c-text);
   &.pm-var-chip--btn {
     cursor: pointer; transition: background .12s, border-color .12s;
@@ -738,7 +738,7 @@ onMounted(async () => {
   background: rgba(0,0,0,.55); display: flex; align-items: center; justify-content: center;
 }
 .modal-box {
-  background: var(--c-surface); border: 1px solid var(--c-border);
+  background: var(--bg-surface); border: 1px solid var(--c-border);
   border-radius: var(--r-xl); padding: var(--sp-6); max-width: 440px; width: 90%;
   display: flex; flex-direction: column; gap: var(--sp-4);
 }
@@ -763,7 +763,7 @@ onMounted(async () => {
 .pm-test-lang-check {
   display: flex; align-items: center; gap: var(--sp-2);
   font-size: .8rem; color: var(--c-text); cursor: pointer;
-  code { font-size: .7rem; color: var(--c-muted); background: var(--c-surface);
+  code { font-size: .7rem; color: var(--c-muted); background: var(--bg-surface);
          padding: 1px 5px; border-radius: 4px; }
 }
 .pm-test-prompt {
@@ -777,7 +777,7 @@ onMounted(async () => {
   display: flex; align-items: center; gap: var(--sp-2);
 }
 .pm-test-result-block {
-  background: var(--c-surface); border: 1px solid var(--c-border);
+  background: var(--bg-surface); border: 1px solid var(--c-border);
   border-radius: var(--r-md); padding: var(--sp-3) var(--sp-4);
   margin-bottom: var(--sp-3);
 }

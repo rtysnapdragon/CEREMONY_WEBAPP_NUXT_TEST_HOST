@@ -356,7 +356,7 @@ definePageMeta(({ layout: 'navbar'}))
     flex-direction: column;
     gap:            var(--space-3, 12px);
     padding:        var(--space-4, 16px);
-    background:     var(--c-surface, #fff);
+    background:     var(--bg-surface, #fff);
     border:         1px solid var(--c-border, rgba(255,140,66,0.16));
     border-radius:  var(--radius-lg, 16px);
 
@@ -494,7 +494,7 @@ definePageMeta(({ layout: 'navbar'}))
     font-family:   inherit;
     font-size:     0.875rem;
     color:         var(--c-text, #1a1510);
-    background:    var(--c-surface, #fff);
+    background:    var(--bg-surface, #fff);
     border:        1px solid var(--c-border, rgba(255,140,66,0.16));
     border-radius: var(--radius-md, 10px);
     outline:       none;

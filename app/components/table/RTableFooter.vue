@@ -215,7 +215,7 @@ function selectRecords(selected) {
 .rty-content,
 .rty-modal {
   .pagination {
-    background: var(--c-surface) !important;
+    background: var(--bg-surface) !important;
 
     &.bg-primary-500 {
       color: white !important;

@@ -1575,7 +1575,7 @@ onUnmounted(() => {
   height: 100%;
   width: 100%;
   min-height: 0;
-  background: var(--c-surface, #fff);
+  background: var(--bg-surface, #fff);
   border-radius: var(--ui-radius-lg, 0.5rem);
   overflow: hidden;
   font-family: var(--font-400) !important;
@@ -1609,7 +1609,7 @@ onUnmounted(() => {
     // }
     th {
       // padding: 10px 2px;
-      background: var(--c-surface, #fff);
+      background: var(--bg-surface, #fff);
       border-bottom: 0.5px solid var(--c-border, #e5e7eb);
       position: sticky;
       top: 0;
@@ -1759,7 +1759,7 @@ onUnmounted(() => {
     position: sticky;
     top: 0;
     z-index: 20;
-    background: var(--c-surface, #fff);
+    background: var(--bg-surface, #fff);
   }
 
   .r-table__content {
@@ -1777,7 +1777,7 @@ onUnmounted(() => {
     position: sticky;
     top: 0;
     z-index: 20;
-    background: var(--c-surface, #fff);
+    background: var(--bg-surface, #fff);
   }
 
   // Footer stays sticky at bottom
@@ -1792,7 +1792,7 @@ onUnmounted(() => {
     // position: sticky;
     // bottom: 0;
     // z-index: 20;
-    // background: var(--c-surface, #fff);
+    // background: var(--bg-surface, #fff);
     // border-top: 1px solid var(--c-border, #e5e7eb);
   }
 
@@ -2125,7 +2125,7 @@ tr[data-state="selected"] {
 // ─── Expanded row ────────────────────────────────────────────────────────────
 .r-table__expanded{
   position: relative;
-  background-color: var(--c-surface) !important;
+  background-color: var(--bg-surface) !important;
   border-bottom: 1px solid var(--c-border) !important;
   padding: 12px 16px;
   // background: color-mix(in srgb, var(--ui-primary) 3%, transparent);
@@ -2280,7 +2280,7 @@ tr[data-state="selected"] {
 //   position: sticky;
 //   bottom: 0;
 //   z-index: 20;
-//   background: var(--c-surface);
+//   background: var(--bg-surface);
 //   // border-top: 1px solid var(--c-border);
 //   left: 0;
 //   right: 0;

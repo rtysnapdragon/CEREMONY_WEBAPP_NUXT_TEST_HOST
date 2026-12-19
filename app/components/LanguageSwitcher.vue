@@ -210,7 +210,7 @@ onUnmounted(() => {
     margin-top: 8px;
     min-width: 160px;
     border-radius: 16px;
-    background: var(--c-surface, #fff);
+    background: var(--bg-surface, #fff);
     border: 1px solid var(--c-border, #f1f5f9);
     box-shadow: 0 10px 30px rgba(15,23,42,0.08);
     padding: 6px;
@@ -255,7 +255,7 @@ onUnmounted(() => {
     font-size: 12px;
     white-space: nowrap;
     border-radius: 10px;
-    background: var(--c-surface, #fafafa);
+    background: var(--bg-surface, #fafafa);
     color: var(--c-text);
     box-shadow: 0 4px 10px rgba(0,0,0,0.08);
   }

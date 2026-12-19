@@ -693,7 +693,7 @@ const planIconClass = (name = '') => {
   display: flex; align-items: center; justify-content: space-between;
   padding: var(--sp-3) var(--sp-4); border-radius: var(--r-lg);
   border: 1px solid var(--c-border); cursor: pointer;
-  background: var(--c-surface); transition: all .15s;
+  background: var(--bg-surface); transition: all .15s;
   &:hover { border-color: var(--c-accent); background: rgba(255,140,66,0.04); }
   &.assigned { border-color: var(--c-accent); background: rgba(255,140,66,0.07); }
 }

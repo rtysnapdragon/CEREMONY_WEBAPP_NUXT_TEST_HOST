@@ -462,7 +462,7 @@ const recentTasks = computed(() => taskStore.tasks.slice(0, 5))
   width: 12px; height: 12px;
   border-radius: var(--r-full);
   background: var(--c-border);
-  border: 2px solid var(--c-surface);
+  border: 2px solid var(--bg-surface);
   flex-shrink: 0;
   z-index: 1;
 }

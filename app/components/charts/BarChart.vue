@@ -144,7 +144,7 @@ const yLabels = computed(() => {
   bottom: calc(100% + 4px);
   left: 50%;
   transform: translateX(-50%) translateY(0);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--border-color);
   border-radius: var(--r-sm);
   padding: 2px 6px;

@@ -297,7 +297,7 @@ watch(() => authStore.isAuthenticated, (val) => {
 .modal-panel {
   width: 100%; max-width: 560px; max-height: 90vh; overflow-y: auto;
   border-radius: var(--r-xl); padding: var(--sp-6);
-  background: var(--c-surface); border: 1px solid var(--c-border);
+  background: var(--bg-surface); border: 1px solid var(--c-border);
 }
 
 .modal-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--sp-5); }

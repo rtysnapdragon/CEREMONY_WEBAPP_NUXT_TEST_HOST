@@ -376,7 +376,7 @@ button {
   padding: var(--sp-6);
   position: relative;
   overflow: hidden;
-  background-color: var(--c-surface);
+  background-color: var(--bg-surface);
 
   &::before {
     content: '';

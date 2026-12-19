@@ -428,7 +428,7 @@ const eventColor = computed(() => activeEvent.value?.color || 'var(--c-accent)')
 // RICH TOOLTIP CARD  (inside RTooltip #content slot)
 // ═══════════════════════════════════════════════════════════════════════════
 .ses__tip {
-  background: var(--c-surface, #1a1a2e);
+  background: var(--bg-surface, #1a1a2e);
   border: 1px solid var(--c-border, rgba(255,255,255,0.08));
   border-radius: 12px;
   padding: 12px 14px;
@@ -447,7 +447,7 @@ const eventColor = computed(() => activeEvent.value?.color || 'var(--c-accent)')
     transform: translateY(-50%) rotate(45deg);
     width: 8px;
     height: 8px;
-    background: var(--c-surface, #1a1a2e);
+    background: var(--bg-surface, #1a1a2e);
     border-left: 1px solid var(--c-border, rgba(255,255,255,0.08));
     border-bottom: 1px solid var(--c-border, rgba(255,255,255,0.08));
   }

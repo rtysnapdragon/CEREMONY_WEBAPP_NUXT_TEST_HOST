@@ -303,7 +303,7 @@ function fmt(d: CalendarDate | null): string {
   font-family:   var(--font-fallback);
   font-size:     0.875rem;
   color:         var(--c-text);
-  background:    var(--c-surface);
+  background:    var(--bg-surface);
   border:        1px solid var(--c-border);
   border-radius: 10px;
   outline:       none;

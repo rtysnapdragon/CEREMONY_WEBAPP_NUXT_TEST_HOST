@@ -601,7 +601,7 @@ onMounted(init)
 
 .qrc-dropdown {
   position: absolute; top: calc(100% + 4px); left: 0; right: 0;
-  background: var(--c-surface-2); border: 1px solid var(--c-border);
+  background: var(--bg-surface-2); border: 1px solid var(--c-border);
   border-radius: var(--r-lg); overflow: hidden; z-index: 50;
   box-shadow: 0 8px 24px rgba(0,0,0,0.3);
 }

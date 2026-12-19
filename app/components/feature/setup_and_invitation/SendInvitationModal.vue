@@ -455,7 +455,7 @@ const statusColor = {
   max-height: calc(100dvh - 40px);
   display: flex;
   flex-direction: column;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-2xl);
   box-shadow: 0 32px 80px rgba(0, 0, 0, 0.5);

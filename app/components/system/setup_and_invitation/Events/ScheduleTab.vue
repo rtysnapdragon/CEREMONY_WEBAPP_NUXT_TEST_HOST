@@ -270,7 +270,7 @@ const toggle = (idx) => {
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg);
   overflow: hidden;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   transition: box-shadow var(--t-base);
 
   &--expanded { box-shadow: var(--glow-accent-sm); border-color: rgba(255,140,66,0.3); }

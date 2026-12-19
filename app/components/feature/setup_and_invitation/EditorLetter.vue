@@ -985,7 +985,7 @@ function selectTemplate(key) {
 
 // ── Accordion panel ───────────────────────────────────────────────────────
 .editor-panel {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-radius: var(--r-xl);
   overflow: hidden;
   padding: 0;
@@ -1248,7 +1248,7 @@ function selectTemplate(key) {
 
 .ilp-frame {
   padding: 24px 2px;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-xl);
   overflow: hidden;

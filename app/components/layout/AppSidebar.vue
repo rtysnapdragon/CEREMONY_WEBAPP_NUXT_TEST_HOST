@@ -437,7 +437,7 @@ const handleLogout = async () => {
   display: flex;
   flex-direction: column;
   height: 100%;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-right: 1px solid var(--color-border);
   overflow: hidden;
   transition:
@@ -984,7 +984,7 @@ const handleLogout = async () => {
     height: 8px;
     border-radius: 50%;
     background: #22c55e;
-    border: 1.5px solid var(--c-surface);
+    border: 1.5px solid var(--bg-surface);
   }
 
   &__info {
@@ -1099,7 +1099,7 @@ const handleLogout = async () => {
     justify-content: center;
     align-items: center;
     border-radius: 9px;
-    background: var(--c-surface);
+    background: var(--bg-surface);
     border: 1px solid var(--color-border);
     opacity: 0;
     transform: translateX(0) scale(0.85);

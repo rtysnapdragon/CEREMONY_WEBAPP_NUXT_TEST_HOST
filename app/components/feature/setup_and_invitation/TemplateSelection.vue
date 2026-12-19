@@ -196,7 +196,7 @@ function applyTemplate() {
     padding: 0 34px 0 34px;
     border-radius: 10px;
     border: 1px solid var(--c-border, rgba(150,150,150,.25));
-    background: var(--c-surface, transparent);
+    background: var(--bg-surface, transparent);
     color: var(--c-text);
     font-size: 14px;
     outline: none;

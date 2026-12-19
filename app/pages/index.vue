@@ -40,7 +40,7 @@ definePageMeta({
   title: "Dashboard",
   description: "",
   icon: "ri-dashboard-line",
-  iconBg: "bg-[var(--c-surface)]",
+  iconBg: "bg-[var(--bg-surface)]",
 });
 const eventStore = useEventStore();
 const { liveStats, start } = useLiveData();

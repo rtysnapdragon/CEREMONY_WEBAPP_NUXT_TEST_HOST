@@ -168,7 +168,7 @@ $transition-easing: cubic-bezier(0.25, 0.1, 0.25, 1);
   gap: 0.6rem;
   padding: 2rem 1.75rem;
   border-radius: 20px;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   box-shadow: var(--glass-shadow);
 }

@@ -137,7 +137,7 @@ const swatches = reactive({
   padding:       var(--sp-1) var(--sp-2);
   border:        1px solid var(--c-border);
   border-radius: var(--r-md);
-  background:    var(--c-surface);
+  background:    var(--bg-surface);
   cursor:        pointer;
   font-family:   var(--font-fallback);
   transition:    border-color var(--t-fast) var(--ease-out),

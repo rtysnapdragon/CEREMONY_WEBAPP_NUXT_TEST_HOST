@@ -193,7 +193,7 @@ const exportItems = computed(() => [
   flex-wrap: wrap;
   gap: 0.5rem;
   padding-bottom: var(--sp-4);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-bottom: 1px solid var(--c-border);
   flex-shrink: 0;       // never compressed by flex parent
   position: sticky;

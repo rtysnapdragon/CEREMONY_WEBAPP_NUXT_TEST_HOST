@@ -227,7 +227,7 @@ async function saveAll() {
 
 .tr-loading { display: flex; flex-direction: column; gap: var(--sp-3); }
 .tr-loading-row { display: flex; gap: var(--sp-3); align-items: flex-start; }
-.tr-skel { border-radius: var(--r-sm); background: var(--c-surface); animation: pulse 1.5s infinite; }
+.tr-skel { border-radius: var(--r-sm); background: var(--bg-surface); animation: pulse 1.5s infinite; }
 .tr-skel-label { width: 120px; height: 52px; flex-shrink: 0; }
 .tr-skel-input { flex: 1; height: 52px; }
 @keyframes pulse { 0%,100%{opacity:.6} 50%{opacity:.3} }
@@ -244,7 +244,7 @@ async function saveAll() {
 .tr-thead {
   display: flex; gap: var(--sp-2);
   padding: var(--sp-2) var(--sp-3);
-  background: var(--c-surface); border-radius: var(--r-md) var(--r-md) 0 0;
+  background: var(--bg-surface); border-radius: var(--r-md) var(--r-md) 0 0;
   border: 1px solid var(--c-border); border-bottom: none;
 }
 .tr-th {

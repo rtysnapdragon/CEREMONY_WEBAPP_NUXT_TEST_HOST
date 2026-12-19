@@ -454,7 +454,7 @@ onUnmounted(() => {
   overflow: hidden;
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   margin-top: 12px;
 }
 
@@ -475,7 +475,7 @@ onUnmounted(() => {
 
   .search-input {
     width: 100%;
-    background: var(--c-surface);
+    background: var(--bg-surface);
     border: 1px solid var(--c-border);
     border-radius: var(--r-md);
     padding: 6px 10px;
@@ -517,7 +517,7 @@ onUnmounted(() => {
   padding: 10px 12px;
   cursor: pointer;
   transition: border-color var(--t-fast), background var(--t-fast);
-  background: var(--c-surface);
+  background: var(--bg-surface);
 
   &:hover { border-color: var(--c-accent); }
   &.active { border-color: var(--c-accent); background: rgba(255,140,66,0.06); }
@@ -573,7 +573,7 @@ onUnmounted(() => {
   border-radius: var(--r-sm);
   font-size: 0.72rem;
   border: 1px solid var(--c-border);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   color: var(--c-text);
   cursor: pointer;
   &:hover { border-color: var(--c-accent); color: var(--c-accent); }
@@ -732,7 +732,7 @@ onUnmounted(() => {
 
 .hex-input {
   flex: 1;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-md);
   padding: 6px 10px;
@@ -756,7 +756,7 @@ onUnmounted(() => {
 .color-picker-float {
   position: fixed;
   z-index: 9999;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg);
   box-shadow: var(--glass-shadow);
@@ -805,7 +805,7 @@ onUnmounted(() => {
 }
 
 .inv-modal {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg);
   width: 380px;

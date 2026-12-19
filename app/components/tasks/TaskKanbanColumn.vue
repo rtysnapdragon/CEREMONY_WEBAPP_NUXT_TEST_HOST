@@ -1,6 +1,6 @@
 <template>
   <article
-    class="group relative flex h-full min-h-0 flex-col overflow-hidden rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--c-surface)] shadow-sm transition-all duration-200"
+    class="group relative flex h-full min-h-0 flex-col overflow-hidden rounded-[var(--r-md)] border border-[var(--c-border)] bg-[var(--bg-surface)] shadow-sm transition-all duration-200"
     :class="[
       dragOverStatus === column.status
         ? 'border-primary ring-2 ring-primary/20'

@@ -708,10 +708,10 @@ usePageBreadCrumb({
   .tpl-card {
     display: flex; flex-direction: column; gap: var(--sp-2);
     padding: var(--sp-3); border: 1px solid var(--c-border);
-    border-radius: var(--r-lg); background: var(--c-surface);
+    border-radius: var(--r-lg); background: var(--bg-surface);
     transition: border-color 0.15s;
     &:hover { border-color: color-mix(in srgb, var(--c-accent) 40%, transparent); }
-    &--active { border-color: var(--c-accent); background: color-mix(in srgb, var(--c-accent) 5%, var(--c-surface)); }
+    &--active { border-color: var(--c-accent); background: color-mix(in srgb, var(--c-accent) 5%, var(--bg-surface)); }
   }
   .tpl-thumb {
     width: 100%; height: 80px; border-radius: var(--r-sm);

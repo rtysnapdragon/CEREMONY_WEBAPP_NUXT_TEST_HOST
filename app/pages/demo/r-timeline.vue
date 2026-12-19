@@ -421,7 +421,7 @@ const hActive = ref(1)
     color:         var(--c-muted);
     font-family:   monospace;
     text-transform: uppercase;
-    background:    var(--c-surface);
+    background:    var(--bg-surface);
     padding:       2px 6px;
     border-radius: 4px;
     border:        1px solid var(--c-border);

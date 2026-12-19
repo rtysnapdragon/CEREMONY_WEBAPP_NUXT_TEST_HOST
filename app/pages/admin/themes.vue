@@ -727,7 +727,7 @@ onUnmounted(cleanup)
   overflow: hidden;
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg, 12px);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   margin-top: 12px;
 }
 
@@ -751,7 +751,7 @@ onUnmounted(cleanup)
     padding: 6px 10px;
     border: 1px solid var(--c-border);
     border-radius: 8px;
-    background: var(--c-surface);
+    background: var(--bg-surface);
     color: var(--c-text);
     font-size: 0.82rem;
     outline: none;
@@ -825,7 +825,7 @@ onUnmounted(cleanup)
   font-size: 0.72rem;
   border: 1px solid var(--c-border);
   border-radius: 5px;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   color: var(--c-text);
   cursor: pointer;
   transition: background 120ms;
@@ -890,7 +890,7 @@ onUnmounted(cleanup)
   gap: 2px;
   padding: 8px 16px 0;
   border-bottom: 1px solid var(--c-border);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   flex-shrink: 0;
 }
 
@@ -1065,7 +1065,7 @@ onUnmounted(cleanup)
   padding: 14px;
   cursor: pointer;
   transition: border-color 150ms, box-shadow 150ms;
-  background: var(--c-surface);
+  background: var(--bg-surface);
 
   &:hover {
     border-color: var(--c-accent);
@@ -1115,7 +1115,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
 .pv-sidebar {
   width: 110px;
   min-width: 110px;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-right: 1px solid var(--c-border);
   display: flex;
   flex-direction: column;
@@ -1171,7 +1171,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
   align-items: center;
   justify-content: space-between;
   padding: 8px 12px;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-bottom: 1px solid var(--c-border);
   flex-shrink: 0;
   gap: 8px;
@@ -1192,7 +1192,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
 .pv-bell-dot {
   position: absolute; top: 2px; right: 2px;
   width: 5px; height: 5px; border-radius: 50%;
-  background: var(--c-danger); border: 1px solid var(--c-surface);
+  background: var(--c-danger); border: 1px solid var(--bg-surface);
 }
 .pv-avatar {
   width: 22px; height: 22px; border-radius: 50%;
@@ -1217,7 +1217,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
   gap: 6px;
 }
 .pv-stat-card {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: 8px;
   padding: 8px;
@@ -1238,7 +1238,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
 
 // Cards
 .pv-card {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: 8px;
   padding: 10px;
@@ -1334,7 +1334,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
 }
 
 .theme-modal {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: 14px;
   width: min(92vw, 480px);
@@ -1444,7 +1444,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
 .color-picker-float {
   position: fixed;
   z-index: 9999;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: 12px;
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
@@ -1457,7 +1457,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
     align-items: center;
     justify-content: space-between;
     padding: 8px 12px;
-    background: var(--c-surface-2, var(--c-bg));
+    background: var(--bg-surface-2, var(--c-bg));
     border-bottom: 1px solid var(--c-border);
     cursor: grab;
 
@@ -1528,11 +1528,11 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
   align-items: center;
   gap: var(--sp-3);
   padding: var(--sp-3) var(--sp-4);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-bottom: 1px solid var(--c-border);
   transition: background 0.15s;
   &:last-child { border-bottom: none; }
-  &:hover { background: color-mix(in srgb, var(--c-accent) 4%, var(--c-surface)); }
+  &:hover { background: color-mix(in srgb, var(--c-accent) 4%, var(--bg-surface)); }
 }
 .extras-label {
   display: flex;
@@ -1555,7 +1555,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
 
 // ── Typography preview ────────────────────────────────────────────────────────
 .typo-preview {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg);
   padding: var(--sp-5);
@@ -1589,10 +1589,10 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
   align-items: center;
   gap: var(--sp-3);
   padding: var(--sp-3) var(--sp-4);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border-bottom: 1px solid var(--c-border);
   &:last-child { border-bottom: none; }
-  &:hover { background: color-mix(in srgb, var(--c-accent) 4%, var(--c-surface)); }
+  &:hover { background: color-mix(in srgb, var(--c-accent) 4%, var(--bg-surface)); }
 }
 .spacing-label {
   display: flex;
@@ -1621,7 +1621,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
   flex-direction: column;
   align-items: stretch;
   gap: 4px;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg);
   padding: var(--sp-4);
@@ -1645,7 +1645,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
   grid-template-columns: 120px 1fr 36px;
   align-items: center;
   gap: var(--sp-4);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-lg);
   padding: var(--sp-4);
@@ -1658,7 +1658,7 @@ $pv-transition: background 200ms ease, color 200ms ease, border-color 200ms ease
 .shadow-box {
   width: 72px;
   height: 54px;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-md);
   display: flex;

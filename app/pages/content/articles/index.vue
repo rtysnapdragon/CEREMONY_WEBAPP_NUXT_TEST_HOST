@@ -540,7 +540,7 @@ onMounted(init);
 }
 
 .article-table-card {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
   border-radius: var(--r-xl);
   overflow: hidden;

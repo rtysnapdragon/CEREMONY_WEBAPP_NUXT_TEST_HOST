@@ -52,7 +52,7 @@ withDefaults(defineProps<{
 $accent-orange: #f97316;
 $accent-gold: #d4a843;
 .glass-card-component {
-  background: var(--c-surface);
+  background: var(--bg-surface);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   // border: 1px solid var(--c-border);

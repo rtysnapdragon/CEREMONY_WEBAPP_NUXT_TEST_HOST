@@ -254,7 +254,7 @@ onMounted(async () => {
   overflow-y: auto;
   border-radius: var(--r-xl);
   padding: var(--sp-6);
-  background: var(--c-surface);
+  background: var(--bg-surface);
   border: 1px solid var(--c-border);
 }
 

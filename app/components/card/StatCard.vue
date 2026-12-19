@@ -59,7 +59,7 @@ const changeIcon = computed(() => {
 <style lang="scss" scoped>
 .stat-card {
   position: relative;
-  background: var(--c-surface);
+  background: var(--bg-surface);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   // border: 1px solid var(--c-border);
