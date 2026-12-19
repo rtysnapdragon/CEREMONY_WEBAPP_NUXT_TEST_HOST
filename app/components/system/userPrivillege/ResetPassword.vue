@@ -7,7 +7,7 @@
         <div class="password-modal">
             <!-- Header -->
             <div class="header">
-                <RTYAvatar :src="user.ImagePath || '/default-user.png'" :gender="user.Gender" size="50"
+                <RAvatar :src="user.ImagePath || '/default-user.png'" :gender="user.Gender" size="50"
                     class="avatar" />
                 <div class="info grid grid-cols-2 gap-2">
                     <div>
